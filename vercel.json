@@ -1,11 +1,7 @@
 {
-  "builds": [
-    {
-      "src": "frontend/package.json",
-      "use": "@vercel/static-build",
-      "config": {
-        "distDir": "dist"
-      }
-    }
-  ]
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "env": {
+    "VITE_API_BASE_URL": "@vite_api_base_url"
+  }
 }

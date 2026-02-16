@@ -1,0 +1,5 @@
+backend/
+.git
+.gitignore
+README.md
+frontend/node_modules
